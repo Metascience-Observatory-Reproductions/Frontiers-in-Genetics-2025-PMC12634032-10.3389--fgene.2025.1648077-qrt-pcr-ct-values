@@ -184,3 +184,7 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "The author(s) declare that financial support was received for the research and/or publication of this article. This work was supported by grants from the Fujian Provincial Natural Science Foundation of China (Nos. 2021J01780 and 2023J01691), National Natural Science Foundation of China (No: 82303917), and Scientific Research Starting Foundation for the Talents of Fujian Medical University Union Hospital (No: 2022XH016)."
+
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
