@@ -12,6 +12,10 @@
 Yaoan Wen, Jiangbin Yang, Shuyuan Zhan, Yuanjing Huang, Guoqiang Chen, Song Zheng, Shaoxing Zhu. "ST8SIA6-AS1 serves as a prognostic biomarker in cancer and exhibits oncogenic properties in prostate cancer". *Frontiers in Genetics*, 2025, volume 16, article 1648077.
 DOI: [10.3389/fgene.2025.1648077](https://doi.org/10.3389/fgene.2025.1648077) · Europe PMC: [PMC12634032](https://europepmc.org/article/PMC/PMC12634032)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `Supplementaryfile1.xlsx` (PMC Open Access supplement) has four sheets. Sheet1 holds log2-transformed TCGA expression values for tumour and normal samples. Sheets 2 to 4 hold qRT-PCR results with the columns `Sample, Primer, Reference, Ct_Mean, Ref_Ct_Mean, Ct_Mean_minus_Ref, F_2^-Ct, F_div_G, Mean, SD`:
@@ -184,7 +188,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "The author(s) declare that financial support was received for the research and/or publication of this article. This work was supported by grants from the Fujian Provincial Natural Science Foundation of China (Nos. 2021J01780 and 2023J01691), National Natural Science Foundation of China (No: 82303917), and Scientific Research Starting Foundation for the Talents of Fujian Medical University Union Hospital (No: 2022XH016)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
